@@ -37,7 +37,7 @@
 	<detail>
 		<band height="26">
 			<element kind="subreport" positionType="Float" stretchType="ContainerHeight" x="3" y="0" width="531" height="22" uuid="fec37bc5-13be-478f-b309-bee6a232b109" runToBottom="false">
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("veicolos")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("veicolos")]]></dataSourceExpression>
 				<expression><![CDATA[$P{DIR_SUBREPORT} + "report_veicoli_dettagli_sub.jasper"]]></expression>
 			</element>
 		</band>

@@ -404,7 +404,7 @@
 				<text><![CDATA[Importo Euro (Presunto)]]></text>
 			</element>
 			<element kind="subreport" positionType="Float" stretchType="ContainerHeight" x="16" y="25" width="524" height="13" uuid="fec37bc5-13be-478f-b309-bee6a232b109" runToBottom="false">
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("printDettagliSpeseOrdineMissione")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("printDettagliSpeseOrdineMissione")]]></dataSourceExpression>
 				<expression><![CDATA[$P{DIR_SUBREPORT} + "ordine_missione_dettagli_sub.jasper"]]></expression>
 			</element>
 			<element kind="staticText" style="bold" positionType="Float" mode="Transparent" x="294" y="50" width="117" height="19" uuid="d1630ffb-e811-4a53-9688-f185a55d02cc" hTextAlign="Right" vTextAlign="Middle" markup="none">

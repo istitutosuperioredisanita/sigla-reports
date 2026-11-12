@@ -193,7 +193,7 @@
 				<parameter name="SUBREPORT_DIR">
 					<expression><![CDATA[$P{SUBREPORT_DIR}]]></expression>
 				</parameter>
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("anniPianoEconomico")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("anniPianoEconomico")]]></dataSourceExpression>
 				<expression><![CDATA[$P{SUBREPORT_DIR} + "rimodula_ppe_anno_sub.jasper"]]></expression>
 			</element>
 		</band>

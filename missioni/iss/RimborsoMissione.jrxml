@@ -455,7 +455,7 @@
 				<text><![CDATA[Importo Euro]]></text>
 			</element>
 			<element kind="subreport" positionType="Float" stretchType="ContainerHeight" x="12" y="2" width="524" height="13" uuid="fec37bc5-13be-478f-b309-bee6a232b109" runToBottom="false">
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("printDettagliSpeseRimborsoMissione")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("printDettagliSpeseRimborsoMissione")]]></dataSourceExpression>
 				<expression><![CDATA[$P{DIR_SUBREPORT} + "rimborso_missione_dettagli_sub.jasper"]]></expression>
 			</element>
 			<element kind="staticText" style="bold" mode="Transparent" x="473" y="-23" width="64" height="25" uuid="f16475be-c442-4f0b-89b4-87aedfa8ecfa" hTextAlign="Center" vTextAlign="Middle" markup="none">

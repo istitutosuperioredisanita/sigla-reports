@@ -211,7 +211,7 @@
 				<text><![CDATA[C H I E D E]]></text>
 			</element>
 			<element kind="subreport" x="10" y="54" width="532" height="38" uuid="fec37bc5-13be-478f-b309-bee6a232b109" runToBottom="false">
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("spostamenti")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("spostamenti")]]></dataSourceExpression>
 				<expression><![CDATA[$P{DIR_SUBREPORT} + "ordine_missione_spostamenti_sub.jasper"]]></expression>
 			</element>
 			<element kind="staticText" x="13" y="29" width="367" height="20" uuid="62b94a39-969b-4b67-8405-cb15cebb1fa4" markup="styled" fontName="Times New Roman" bold="true" pdfFontName="Times-Bold" pdfEmbedded="true">

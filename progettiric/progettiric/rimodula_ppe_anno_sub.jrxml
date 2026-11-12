@@ -19,7 +19,7 @@
 				<parameter name="P_ANNO">
 					<expression><![CDATA[$F{anno}]]></expression>
 				</parameter>
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("vociPianoEconomico")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("vociPianoEconomico")]]></dataSourceExpression>
 				<expression><![CDATA[$P{SUBREPORT_DIR} + "rimodula_ppe_voce_sub.jasper"]]></expression>
 			</element>
 		</band>

@@ -78,7 +78,7 @@ $F{annoInizio} +"-"+  $F{annoFine} +"-"+  $F{laboratorio}]]></expression>
 			</element>
 			<element kind="subreport" stretchType="ContainerHeight" x="14" y="71" width="524" height="13" uuid="d86635d9-7008-4064-b688-3ece16735a9a" runToBottom="false">
 				<property name="com.jaspersoft.studio.unit.x" value="px"/>
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("speseCNR")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("speseCNR")]]></dataSourceExpression>
 				<expression><![CDATA[$P{DIR_SUBREPORT} + "speseCNR.jasper"]]></expression>
 			</element>
 			<element kind="break" x="0" y="80" width="96" height="1" uuid="5982f598-eb5e-4ce1-9bde-bd85bf712eeb"/>
@@ -119,7 +119,7 @@ $F{annoInizio} +"-"+  $F{annoFine} +"-"+  $F{laboratorio}]]></expression>
 				<expression><![CDATA["SPESE DI MISSIONE PERSONALE DELL'UNITA' PARTNER ("+ $F{nazione} +") SU FONDI PROPRI (Fondi B)"]]></expression>
 			</element>
 			<element kind="subreport" stretchType="ContainerHeight" x="14" y="71" width="524" height="13" uuid="493a5908-4c24-4b8c-85e2-8a3cd91bd074" runToBottom="false">
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("spesePartner")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("spesePartner")]]></dataSourceExpression>
 				<expression><![CDATA[$P{DIR_SUBREPORT} + "spesePartner.jasper"]]></expression>
 			</element>
 			<element kind="break" x="0" y="80" width="95" height="1" uuid="a6a66064-83d5-404e-8425-24576e05704e"/>
@@ -133,7 +133,7 @@ PROPRI (eventuali Fondi C)]]></text>
 			</element>
 			<element kind="subreport" stretchType="ContainerHeight" x="14" y="71" width="524" height="13" uuid="ee6de089-0037-4f1f-bd1b-3678aec3e385" runToBottom="false">
 				<property name="com.jaspersoft.studio.unit.x" value="px"/>
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("speseAltreIstituzioniItaliane")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("speseAltreIstituzioniItaliane")]]></dataSourceExpression>
 				<expression><![CDATA[$P{DIR_SUBREPORT} + "speseAltreIstituzioniItaliane.jasper"]]></expression>
 			</element>
 		</band>

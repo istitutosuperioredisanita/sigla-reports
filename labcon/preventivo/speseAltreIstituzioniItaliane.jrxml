@@ -71,7 +71,7 @@ Previsto]]></text>
 				<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				<property name="com.jaspersoft.studio.unit.x" value="px"/>
 				<property name="com.jaspersoft.studio.unit.height" value="px"/>
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("speseMissioniPersonale")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("speseMissioniPersonale")]]></dataSourceExpression>
 				<expression><![CDATA[$P{DIR_SUBREPORT} + "speseMissioniPersonale.jasper"]]></expression>
 			</element>
 			<element kind="staticText" x="311" y="0" width="69" height="20" uuid="ee80cb8d-1c3f-4e26-b84c-67b3c40f9260" hTextAlign="Center" vTextAlign="Middle" fontSize="8" bold="true">
@@ -151,7 +151,7 @@ Previsto]]></text>
 				<property name="com.jaspersoft.studio.unit.width" value="px"/>
 				<property name="com.jaspersoft.studio.unit.x" value="px"/>
 				<property name="com.jaspersoft.studio.unit.height" value="px"/>
-				<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("speseAltre")]]></dataSourceExpression>
+				<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("speseAltre")]]></dataSourceExpression>
 				<expression><![CDATA[$P{DIR_SUBREPORT} + "speseAltre.jasper"]]></expression>
 			</element>
 			<element kind="staticText" x="311" y="0" width="69" height="20" uuid="ee80cb8d-1c3f-4e26-b84c-67b3c40f9260" hTextAlign="Center" vTextAlign="Middle" fontSize="8" bold="true">

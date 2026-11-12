@@ -946,7 +946,7 @@
 					<text><![CDATA[Cognome Nome]]></text>
 				</element>
 				<element kind="subreport" stretchType="ContainerHeight" x="0" y="25" width="531" height="13" uuid="fec37bc5-13be-478f-b309-bee6a232b109" runToBottom="false">
-					<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("laboratori")]]></dataSourceExpression>
+					<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("laboratori")]]></dataSourceExpression>
 					<expression><![CDATA[$P{DIR_SUBREPORT} + "report_laboratori_sub.jasper"]]></expression>
 				</element>
 				<element kind="staticText" style="bold" mode="Transparent" x="197" y="0" width="173" height="25" uuid="cb04094e-8f8d-446e-80f9-50e0252c7ee3" hTextAlign="Center" vTextAlign="Middle" markup="none">
@@ -1010,7 +1010,7 @@
 					<text><![CDATA[Surname Name]]></text>
 				</element>
 				<element kind="subreport" positionType="Float" stretchType="ContainerHeight" x="0" y="25" width="531" height="13" uuid="8a89671f-4de8-4e84-afae-02ccd0ae7cf9" runToBottom="false">
-					<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("resTeam")]]></dataSourceExpression>
+					<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("resTeam")]]></dataSourceExpression>
 					<expression><![CDATA[$P{DIR_SUBREPORT} + "report_laboratori_resTeam_sub.jasper"]]></expression>
 				</element>
 				<element kind="staticText" style="bold" positionType="Float" mode="Transparent" x="351" y="0" width="180" height="25" uuid="8abe4c38-9a81-4aa8-a614-00ea8e05e5c5" hTextAlign="Center" vTextAlign="Middle" markup="none">
@@ -1065,7 +1065,7 @@
 					<text><![CDATA[Tipo]]></text>
 				</element>
 				<element kind="subreport" positionType="Float" stretchType="ContainerHeight" x="0" y="25" width="531" height="13" uuid="8a89671f-4de8-4e84-afae-02ccd0ae7cf9" runToBottom="false">
-					<dataSourceExpression><![CDATA[((net.sf.jasperreports.engine.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("member")]]></dataSourceExpression>
+					<dataSourceExpression><![CDATA[((net.sf.jasperreports.json.data.JsonDataSource)$P{REPORT_DATA_SOURCE}).subDataSource("member")]]></dataSourceExpression>
 					<expression><![CDATA[$P{DIR_SUBREPORT} + "report_laboratori_member_sub.jasper"]]></expression>
 				</element>
 				<element kind="staticText" style="bold" positionType="Float" mode="Transparent" x="440" y="0" width="91" height="25" uuid="d939e2a4-a17c-43f8-b1b5-dba0389f42e5" hTextAlign="Center" vTextAlign="Middle" markup="none">
