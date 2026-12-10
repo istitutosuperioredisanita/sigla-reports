@@ -130,7 +130,7 @@
 			<expression><![CDATA["<style pdfFontName='Times-Bold' isBold='true'>Importo Anticipo €  </style>"+ $F{importoAnticipo}]]></expression>
 		</element>
 		<element kind="textField" x="11" y="13" width="542" height="20" uuid="38c47c71-b600-4496-ba44-5e6d1372a73c" textAdjust="StretchHeight" markup="styled" fontName="Times New Roman">
-			<expression><![CDATA["<style pdfFontName='Times-Bold' isBold='true'>Annotazioni   </style>"+ $F{note}]]></expression>
+			<expression><![CDATA["<style pdfFontName='Times-Bold' isBold='true'>Annotazioni   </style>"+ (($F{note} == null) ? "" : $F{note}.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))]]></expression>
 		</element>
 		<element kind="rectangle" x="1" y="90" width="554" height="79" uuid="47bb9ae0-dd67-413c-a2fb-fdaf2195bd29" radius="10"/>
 		<element kind="staticText" style="bold" x="200" y="98" width="161" height="17" uuid="0f1c2a64-f520-4bc7-8282-edbdd34c9233" hTextAlign="Center">
@@ -138,7 +138,7 @@
 		</element>
 		<element kind="textField" x="10" y="115" width="543" height="20" uuid="ab6edefc-339a-4161-989a-1b243a126789" textAdjust="StretchHeight" blankWhenNull="false" hTextAlign="Justified" markup="styled" fontName="Times New Roman" underline="false">
 			<paragraph lineSpacing="1_1_2"/>
-			<expression><![CDATA["<style pdfFontName='Times-Bold' isBold='true'>Oggetto della Missione   </style>"+ $F{oggetto}]]></expression>
+			<expression><![CDATA["<style pdfFontName='Times-Bold' isBold='true'>Oggetto della Missione   </style>"+ (($F{oggetto} == null) ? "" : $F{oggetto}.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;"))]]></expression>
 		</element>
 		<element kind="textField" positionType="Float" x="11" y="139" width="350" height="20" uuid="6688f5cd-6cd4-4b71-8a77-95aa536fb7b8" textAdjust="StretchHeight" blankWhenNull="true" markup="styled" fontName="Times New Roman">
 			<expression><![CDATA["<style pdfFontName='Times-Bold' isBold='true'>Inizio Missione  </style>"+ $F{dataInizioMissione} + "       <style pdfFontName='Times-Bold' isBold='true'>Fine Missione  </style>"+  $F{dataFineMissione}]]></expression>
