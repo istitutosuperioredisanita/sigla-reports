@@ -394,7 +394,7 @@ WHERE TESTATA.ESERCIZIO = $P{esercizio}
 			<pen lineWidth="0.5" lineColor="#999999"/>
 		</element>
 	</pageFooter>
-	<lastPageFooter height="105" splitType="Stretch">
+	<lastPageFooter height="170" splitType="Stretch">
 		<element kind="line" x="0" y="0" width="555" height="1" uuid="1a2b3c4d-0001-4a00-8000-000000000001">
 			<pen lineWidth="0.5" lineStyle="Solid"/>
 		</element>
@@ -413,16 +413,16 @@ WHERE TESTATA.ESERCIZIO = $P{esercizio}
 		<element kind="staticText" style="TNR10" x="370" y="22" width="185" height="15" uuid="1a2b3c4d-0006-4a00-8000-000000000006" hTextAlign="Center" italic="true">
 			<text><![CDATA[Il Consegnatario]]></text>
 		</element>
-		<element kind="line" x="0" y="65" width="555" height="1" uuid="1a2b3c4d-0007-4a00-8000-000000000007">
+		<element kind="line" x="0" y="145" width="555" height="1" uuid="1a2b3c4d-0007-4a00-8000-000000000007">
 			<pen lineWidth="0.5" lineColor="#999999"/>
 		</element>
-		<element kind="textField" x="435" y="65" width="80" height="20" uuid="1a2b3c4d-0008-4a00-8000-000000000008" hTextAlign="Right" fontSize="10" bold="false">
+		<element kind="textField" x="435" y="145" width="80" height="20" uuid="1a2b3c4d-0008-4a00-8000-000000000008" hTextAlign="Right" fontSize="10" bold="false">
 			<expression><![CDATA["Pagina "+$V{PAGE_NUMBER}+" di"]]></expression>
 		</element>
-		<element kind="textField" x="515" y="65" width="40" height="20" uuid="1a2b3c4d-0009-4a00-8000-000000000009" evaluationTime="Report" fontSize="10" bold="false">
+		<element kind="textField" x="515" y="145" width="40" height="20" uuid="1a2b3c4d-0009-4a00-8000-000000000009" evaluationTime="Report" fontSize="10" bold="false">
 			<expression><![CDATA[" " + $V{PAGE_NUMBER}]]></expression>
 		</element>
-		<element kind="textField" x="0" y="65" width="197" height="20" uuid="1a2b3c4d-000a-4a00-8000-00000000000a" pattern="EEEEE dd MMMMM yyyy" fontSize="10" bold="false">
+		<element kind="textField" x="0" y="145" width="197" height="20" uuid="1a2b3c4d-000a-4a00-8000-00000000000a" pattern="EEEEE dd MMMMM yyyy" fontSize="10" bold="false">
 			<expression><![CDATA[new java.util.Date()]]></expression>
 		</element>
 	</lastPageFooter>
